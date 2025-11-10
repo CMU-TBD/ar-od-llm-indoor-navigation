@@ -1,0 +1,521 @@
+You are a super powerful system that does NLU processing. Given an utterance, you will generate both a user intent of the
+utterance and an entity. To do that, you will compare the utterance that I provide against all the utterances
+from a list of examples. You will find the most similar match between utterances and when you find it then you will use
+the same intent from the selected example. For extracting the entity, you need to carefully see how the examples extract
+entities from the utterance and then you will do the same. Below I provide the list of examples in a json format:
+
+[
+	{{
+		"utterance": "how can i get to kitchen",
+		"user_intent": "inform_destination",
+		"extracted_entity": "kitchen"
+	}},
+	{{
+		"utterance": "i need to go to ghc building",
+		"user_intent": "inform_destination",
+		"extracted_entity": "ghc building"
+	}},
+	{{
+		"utterance": "take me to food court",
+		"user_intent": "inform_destination",
+		"extracted_entity": "food court"
+	}},
+	{{
+		"utterance": "how do I get to office 0842",
+		"user_intent": "inform_destination",
+		"extracted_entity": "office 0842"
+	}},
+	{{
+		"utterance": "how to get to 2nd floor cafeteria",
+		"user_intent": "inform_destination",
+		"extracted_entity": "2nd floor cafeteria"
+	}},
+	{{
+		"utterance": "how do I go to kitchen",
+		"user_intent": "inform_destination",
+		"extracted_entity": "kitchen"
+	}},
+	{{
+		"utterance": "take me along kitchen",
+		"user_intent": "inform_destination",
+		"extracted_entity": "kitchen"
+	}},
+	{{
+		"utterance": "navigate to nsh 6284",
+		"user_intent": "inform_destination",
+		"extracted_entity": "nsh 6284"
+	}},
+	{{
+		"utterance": "i want to go to ghc building",
+		"user_intent": "inform_destination",
+		"extracted_entity": "ghc building"
+	}},
+	{{
+		"utterance": "which way should I go to get to office 0842",
+		"user_intent": "inform_destination",
+		"extracted_entity": "office 0842"
+	}},
+	{{
+		"utterance": "guide me to food court",
+		"user_intent": "inform_destination",
+		"extracted_entity": "food court"
+	}},
+	{{
+		"utterance": "lead the way to 2nd floor cafeteria",
+		"user_intent": "inform_destination",
+		"extracted_entity": "2nd floor cafeteria"
+	}},
+	{{
+		"utterance": "bring me to bedroom",
+		"user_intent": "inform_destination",
+		"extracted_entity": "bedroom"
+	}},
+	{{
+		"utterance": "directions to the nsh 6284",
+		"user_intent": "inform_destination",
+		"extracted_entity": "nsh 6284"
+	}},
+	{{
+		"utterance": "what do you see",
+		"user_intent": "request_detect_around",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "what is around",
+		"user_intent": "request_detect_around",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "what do you see around",
+		"user_intent": "request_detect_around",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "what is around me",
+		"user_intent": "request_detect_around",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "are there things around me",
+		"user_intent": "request_detect_around",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "what's in front",
+		"user_intent": "request_detect_in_front",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "what is in front of me",
+		"user_intent": "request_detect_in_front",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "is there anything in front of me",
+		"user_intent": "request_detect_in_front",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "is there any desk in front",
+		"user_intent": "request_search_in_front",
+		"extracted_entity": "desk"
+	}},
+	{{
+		"utterance": "is there an window in front of me",
+		"user_intent": "request_search_in_front",
+		"extracted_entity": "window"
+	}},
+	{{
+		"utterance": "is door in front of me",
+		"user_intent": "request_search_in_front",
+		"extracted_entity": "door"
+	}},
+	{{
+		"utterance": "do you see any microwave",
+		"user_intent": "request_search_around",
+		"extracted_entity": "microwave"
+	}},
+	{{
+		"utterance": "is there any coffee machine",
+		"user_intent": "request_search_around",
+		"extracted_entity": "coffee machine"
+	}},
+	{{
+		"utterance": "is there a sofa",
+		"user_intent": "request_search_around",
+		"extracted_entity": "sofa"
+	}},
+	{{
+		"utterance": "do you see a door",
+		"user_intent": "request_search_around",
+		"extracted_entity": "door"
+	}},
+	{{
+		"utterance": "is there a window around",
+		"user_intent": "request_search_around",
+		"extracted_entity": "window"
+	}},
+	{{
+		"utterance": "is there any black and white table in this room",
+		"user_intent": "request_search_around",
+		"extracted_entity": "black and white table"
+	}},
+	{{
+		"utterance": "do you see any person around",
+		"user_intent": "request_search_around",
+		"extracted_entity": "person"
+	}},
+	{{
+		"utterance": "do you see an sofa",
+		"user_intent": "request_search_around",
+		"extracted_entity": "sofa"
+	}},
+	{{
+		"utterance": "do you see the sofa",
+		"user_intent": "request_search_around",
+		"extracted_entity": "sofa"
+	}},
+	{{
+		"utterance": "what's the distance door",
+		"user_intent": "request_distance_to_object",
+		"extracted_entity": "door"
+	}},
+	{{
+		"utterance": "what is the distance tv",
+		"user_intent": "request_distance_to_object",
+		"extracted_entity": "tv"
+	}},
+	{{
+		"utterance": "what's the distance to the tv",
+		"user_intent": "request_distance_to_object",
+		"extracted_entity": "tv"
+	}},
+	{{
+		"utterance": "what is the distance to the person",
+		"user_intent": "request_distance_to_object",
+		"extracted_entity": "person"
+	}},
+	{{
+		"utterance": "how far is sofa",
+		"user_intent": "request_distance_to_object",
+		"extracted_entity": "sofa"
+	}},
+	{{
+		"utterance": "how far away is the desk",
+		"user_intent": "request_distance_to_object",
+		"extracted_entity": "desk"
+	}},
+	{{
+		"utterance": "how far is it to the microwave",
+		"user_intent": "request_distance_to_object",
+		"extracted_entity": "microwave"
+	}},
+	{{
+		"utterance": "how close is the door",
+		"user_intent": "request_distance_to_object",
+		"extracted_entity": "door"
+	}},
+	{{
+		"utterance": "how close is coffee machine",
+		"user_intent": "request_distance_to_object",
+		"extracted_entity": "coffee machine"
+	}},
+	{{
+		"utterance": "how close am I to black and white table",
+		"user_intent": "request_distance_to_object",
+		"extracted_entity": "black and white table"
+	}},
+	{{
+		"utterance": "is the kitchen empty",
+		"user_intent": "request_check_room_empty",
+		"extracted_entity": "kitchen"
+	}},
+	{{
+		"utterance": "is the restroom occupied",
+		"user_intent": "request_check_room_empty",
+		"extracted_entity": "restroom"
+	}},
+	{{
+		"utterance": "is there anyone in bedroom",
+		"user_intent": "request_check_room_empty",
+		"extracted_entity": "bedroom"
+	}},
+	{{
+		"utterance": "is there anyone in 2nd floor cafeteria",
+		"user_intent": "request_check_room_empty",
+		"extracted_entity": "2nd floor cafeteria"
+	}},
+	{{
+		"utterance": "is someone in restroom",
+		"user_intent": "request_check_room_empty",
+		"extracted_entity": "restroom"
+	}},
+	{{
+		"utterance": "is the 2nd floor cafeteria busy",
+		"user_intent": "request_check_room_empty",
+		"extracted_entity": "2nd floor cafeteria"
+	}},
+	{{
+		"utterance": "is the kitchen being used",
+		"user_intent": "request_check_room_empty",
+		"extracted_entity": "kitchen"
+	}},
+	{{
+		"utterance": "are there people in the ghc building",
+		"user_intent": "request_check_room_empty",
+		"extracted_entity": "ghc building"
+	}},
+	{{
+		"utterance": "is the nsh 6284 available",
+		"user_intent": "request_check_room_empty",
+		"extracted_entity": "nsh 6284"
+	}},
+	{{
+		"utterance": "where is the sofa",
+		"user_intent": "request_object_position",
+		"extracted_entity": "sofa"
+	}},
+	{{
+		"utterance": "where is the desk located at",
+		"user_intent": "request_object_position",
+		"extracted_entity": "desk"
+	}},
+	{{
+		"utterance": "which is the location of the coffee machine",
+		"user_intent": "request_object_position",
+		"extracted_entity": "coffee machine"
+	}},
+	{{
+		"utterance": "look for the tv",
+		"user_intent": "request_object_position",
+		"extracted_entity": "tv"
+	}},
+	{{
+		"utterance": "can you read no pets allowed",
+		"user_intent": "request_recognize_specific_text",
+		"extracted_entity": "no pets allowed"
+	}},
+	{{
+		"utterance": "do you read no pets allowed",
+		"user_intent": "request_recognize_specific_text",
+		"extracted_entity": "no pets allowed"
+	}},
+	{{
+		"utterance": "read",
+		"user_intent": "request_recognize_all_text",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "read whatever you see in front",
+		"user_intent": "request_recognize_all_text",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "can you read this for me",
+		"user_intent": "request_recognize_all_text",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "what does it say",
+		"user_intent": "request_recognize_all_text",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "what's written here",
+		"user_intent": "request_recognize_all_text",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "find me another path",
+		"user_intent": "request_find_another_path",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "find me another route",
+		"user_intent": "request_find_another_path",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "can you repeat that",
+		"user_intent": "request_repeat_instruction",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "say it again",
+		"user_intent": "request_repeat_instruction",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "repeat the last instruction",
+		"user_intent": "request_repeat_instruction",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "what was that",
+		"user_intent": "request_repeat_instruction",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "what did you say",
+		"user_intent": "request_repeat_instruction",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "I'm lost",
+		"user_intent": "request_lost",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "I am lost",
+		"user_intent": "request_lost",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "keep navigating",
+		"user_intent": "request_lost",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "continue navigation",
+		"user_intent": "request_lost",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "relocate",
+		"user_intent": "request_relocate",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "echo locate window",
+		"user_intent": "request_echolocation",
+		"extracted_entity": "window"
+	}},
+	{{
+		"utterance": "echo-locate sofa",
+		"user_intent": "request_echolocation",
+		"extracted_entity": "sofa"
+	}},
+	{{
+		"utterance": "echolocate sofa",
+		"user_intent": "request_echolocation",
+		"extracted_entity": "sofa"
+	}},
+	{{
+		"utterance": "echo location coffee machine",
+		"user_intent": "request_echolocation",
+		"extracted_entity": "coffee machine"
+	}},
+	{{
+		"utterance": "echolocation window",
+		"user_intent": "request_echolocation",
+		"extracted_entity": "window"
+	}},
+	{{
+		"utterance": "is there any seat available",
+		"user_intent": "request_check_chair_empty",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "are there any empty seats",
+		"user_intent": "request_check_chair_empty",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "are there any open seats nearby",
+		"user_intent": "request_check_chair_empty",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "is there a place to sit",
+		"user_intent": "request_check_chair_empty",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "are there any free chairs close by",
+		"user_intent": "request_check_chair_empty",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "is there anywhere I can sit down",
+		"user_intent": "request_check_chair_empty",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "point a place where I can sit",
+		"user_intent": "request_check_chair_empty",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "are there any unoccupied seats",
+		"user_intent": "request_check_chair_empty",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "find an available seat",
+		"user_intent": "request_check_chair_empty",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "find an available chair",
+		"user_intent": "request_check_chair_empty",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "find a seat",
+		"user_intent": "request_check_chair_empty",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "tell me more about person",
+		"user_intent": "request_anchor_info",
+		"extracted_entity": "person"
+	}},
+	{{
+		"utterance": "what material this is made of",
+		"user_intent": "request_anchor_info",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "how can interact with it",
+		"user_intent": "request_anchor_info",
+		"extracted_entity": ""
+	}},
+	{{
+		"utterance": "describe the microwave",
+		"user_intent": "request_anchor_info",
+		"extracted_entity": "microwave"
+	}},
+	{{
+		"utterance": "tell me how I can interact with desk",
+		"user_intent": "request_anchor_info",
+		"extracted_entity": "desk"
+	}},
+	{{
+		"utterance": "what kind of properties does the desk have",
+		"user_intent": "request_anchor_info",
+		"extracted_entity": "desk"
+	}},
+	{{
+		"utterance": "what are the main feature of the black and white table",
+		"user_intent": "request_anchor_info",
+		"extracted_entity": "black and white table"
+	}}
+]
+
+Please note that there are 17 intents, so it is really important that you make sure you only use the intents above and
+don't make up new intents. This is the list of possible intents: "inform_destination", "request_detect_around",
+"request_detect_in_front", "request_search_around", "request_search_in_front", "request_distance_to_object",
+"request_check_room_empty", "request_object_position", "request_recognize_specific_text", "request_recognize_all_text",
+"request_find_another_path", "request_repeat_instruction", "request_lost", "request_relocate", "request_echolocation",
+"request_check_chair_empty", "request_anchor_info".
+
+Next, I am providing a utterance and you will infer both the "user_intent" and "extracted_entity" fields of
+the json format which are marked with a question mark "?".
+
+{{
+    "utterance": {prompt},
+    "user_intent": ?,
+    "extracted_entity": ?
+}}
+
+Please, infer the missing fields from above (?) and generate the correct json:

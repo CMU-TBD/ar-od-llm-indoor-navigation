@@ -1,0 +1,18 @@
+intent,ex 1,ex 2,ex 3,ex 4,ex 5
+request-route,How can I get to the $destination$?,I need to go to the $destination$,tell me how to get to the kitchen,give me directions to get to the kitchen,Could you guide me the way to get to the kitchen?
+request-replan,Find me another route to the $destination$,Search for a different path to the $destination$,"the path is blocked, recalculate another route to the $destination$",I need another route to reach the $destination$,take me another route
+confirm-route,take me along $route$,I'll take the $route$,"OK, guide me through $route$",I prefer to take the $route$,Let's try $route$
+find-object,do you see any $object$ around?,do you see a $object$?,tell me if you see a $object$,is there any $object$ around?,look for a $object$
+is-room-occupied,is the $room$ occupied?,is the $room$ empty?,do you see anybody in the $room$?,do you see people inside the $room$?,tell if the $room$ is either empty or occupied?
+recall-object,where is the $object$ you saw earlier located?,do you recall where the $object$ is?,where was the $object$ situated?,do you remember where the $object$ was located?,I dont' recall where the $object$ was. Do you?
+dist-to-object,how far is the $object$?,what's the distance to the $object$?,how far is the $object$ from my current position?,is the $object$ too far from me?,I want to know how far is the $object$
+look-around,tell me what you see around?,what do you see?,list whatever you are seeing,enumerate the objects you are seeing,tell me what you are seeing now
+offer-routes,there are 3 routes. $route-list$. Which route do you prefer?,I found three different routes. $route-list$. Any preference?,You can choose between these three routes: $route-list$,there are three options: $route-list$. Which one you want to follow?,I found 3 paths: $route-list$. Which path you want to take?
+navigate,"OK, so now $action$",Let's start. $action$,"First, $action$",Sure. $action$,Got it. $action$
+object-found,"yes, I see a $object$ right in front of you","Alright, I have detected a $object$ in front of you","yes, there's a $object$ in front","Confirmed, I see a $object$",I can perceive a $object$ in front of you
+object-not-found,"No, I don't see any $object$ around",I can't see any $object$,I think there is no $object$ around,There's no $object$ in front of you,I can't perceive any $object$
+room-empty,"The $room$ is empty, I don't see any person",I think the $room$ is empty,I don't see anyone in the $room$,I can't see anyone in the $room$.,the $room$ is empty
+room-occupied,"The $room$ is occupied, I see $persons$ people","The room is not empty, I see $persons$ people inside","I think the $room$ is occupied, I see $persons$ people","I see $persons$ people in there, so the $room$ is occupied",the $room$ is occupied with $persons$ people
+provide-pos-obj,The $object$ is $distance$ feet away $position$,"Sure, it seems that the $object$ is $distance$ feet away $position$","The $object is $position$, at $distance$ feet away","Yes, I recall where the $object$ is. it is $distance$ feet away $position$","Sure, I do remember where the $object$ is. it is $distance$ feet away $position$"
+provide-distance,The $object$ is $distance$ feet away,"The $object$ is not too far, it is only $distance$ feet away","The $object$ is near you, it is only $distance$ feet away","From your position to the $object$, I estimate $distance$ feet",I think the $object$ is $distance$ feet away
+list-objects,I see $object-list$,"OK, I can see $object-list$","Sure, there are a $object-list$",Let me list what I see: $object-list$,Let's see. I detect $object-list$

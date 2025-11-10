@@ -1,0 +1,192 @@
+[
+    [
+        "tell me how to get to the kitchen",
+        "OK, guide me through route 2",
+        "is the kitchen empty?",
+        "enumerate the objects you are seeing",
+        "is there any bottle of water around?",
+        "I want to know how far is the microwave oven",
+        "I dont' recall where the coffee machine was. Do you?"
+    ],
+    [
+        "Could you guide me the way to get to the kitchen?",
+        "Let's try route 2",
+        "do you see people inside the conference room?",
+        "the path is blocked, recalculate another route to the conference room",
+        "list whatever you are seeing",
+        "look for a refrigerator",
+        "is the refrigerator too far from me?",
+        "where is the fridge you saw earlier located?"
+    ],
+    [
+        "tell me how to get to the kitchen",
+        "take me along route 1",
+        "tell if the kitchen is either empty or occupied?",
+        "enumerate the objects you are seeing",
+        "do you see any coffee machine around?",
+        "how far is the microwave oven from my current position?",
+        "do you remember where the fridge was located?"
+    ],
+    [
+        "give me directions to get to the kitchen",
+        "take me along route 1",
+        "do you see anybody in the conference room?",
+        "Search for a different path to the kitchen",
+        "tell me what you see around?",
+        "do you see a refrigerator?",
+        "I want to know how far is the refrigerator",
+        "where was the bottle of water situated?"
+    ],
+    [
+        "Could you guide me the way to get to the kitchen?",
+        "I prefer to take the route 2",
+        "do you see people inside the kitchen?",
+        "tell me what you see around?",
+        "tell me if you see a bottle of water",
+        "I want to know how far is the bottle of water",
+        "do you recall where the coffee machine is?"
+    ],
+    [
+        "I need to go to the kitchen",
+        "take me along route 2",
+        "is the conference room occupied?",
+        "the path is blocked, recalculate another route to the conference room",
+        "tell me what you are seeing now",
+        "do you see any refrigerator around?",
+        "what's the distance to the door?",
+        "do you remember where the door was located?"
+    ],
+    [
+        "I need to go to the kitchen",
+        "I prefer to take the route 2",
+        "is the kitchen empty?",
+        "tell me what you see around?",
+        "do you see a bottle of water?",
+        "what's the distance to the coffee machine?",
+        "do you remember where the door was located?"
+    ],
+    [
+        "Could you guide me the way to get to the kitchen?",
+        "I'll take the route 2",
+        "do you see anybody in the conference room?",
+        "the path is blocked, recalculate another route to the conference room",
+        "what do you see?",
+        "do you see any door around?",
+        "what's the distance to the coffee machine?",
+        "where is the fridge you saw earlier located?"
+    ],
+    [
+        "Could you guide me the way to get to the kitchen?",
+        "I prefer to take the route 1",
+        "tell if the conference room is either empty or occupied?",
+        "tell me what you are seeing now",
+        "do you see any bottle of water around?",
+        "is the door too far from me?",
+        "where was the coffee machine situated?"
+    ],
+    [
+        "tell me how to get to the kitchen",
+        "Let's try route 2",
+        "tell if the conference room is either empty or occupied?",
+        "I need another route to reach the kitchen",
+        "list whatever you are seeing",
+        "is there any refrigerator around?",
+        "how far is the door from my current position?",
+        "I dont' recall where the door was. Do you?"
+    ],
+    [
+        "I need to go to the kitchen",
+        "OK, guide me through route 1",
+        "is the kitchen occupied?",
+        "tell me what you are seeing now",
+        "look for a bottle of water",
+        "is the microwave oven too far from me?",
+        "where is the refrigerator you saw earlier located?"
+    ],
+    [
+        "Could you guide me the way to get to the kitchen?",
+        "I prefer to take the route 2",
+        "is the kitchen empty?",
+        "take me another route",
+        "enumerate the objects you are seeing",
+        "do you see any refrigerator around?",
+        "what's the distance to the door?",
+        "do you recall where the door is?"
+    ],
+    [
+        "I need to go to the kitchen",
+        "Let's try route 2",
+        "is the kitchen occupied?",
+        "what do you see?",
+        "do you see a door?",
+        "what's the distance to the bottle of water?",
+        "do you remember where the microwave oven was located?"
+    ],
+    [
+        "give me directions to get to the kitchen",
+        "I'll take the route 2",
+        "do you see people inside the conference room?",
+        "Search for a different path to the conference room",
+        "tell me what you are seeing now",
+        "tell me if you see a fridge",
+        "is the fridge too far from me?",
+        "I dont' recall where the bottle of water was. Do you?"
+    ],
+    [
+        "give me directions to get to the kitchen",
+        "I'll take the route 1",
+        "is the conference room occupied?",
+        "enumerate the objects you are seeing",
+        "look for a fridge",
+        "how far is the bottle of water from my current position?",
+        "where is the coffee machine you saw earlier located?"
+    ],
+    [
+        "How can I get to the conference room?",
+        "I'll take the route 1",
+        "is the conference room empty?",
+        "the path is blocked, recalculate another route to the conference room",
+        "enumerate the objects you are seeing",
+        "do you see a refrigerator?",
+        "is the fridge too far from me?",
+        "do you recall where the coffee machine is?"
+    ],
+    [
+        "I need to go to the conference room",
+        "I prefer to take the route 1",
+        "is the conference room occupied?",
+        "list whatever you are seeing",
+        "do you see a refrigerator?",
+        "I want to know how far is the refrigerator",
+        "I dont' recall where the bottle of water was. Do you?"
+    ],
+    [
+        "I need to go to the kitchen",
+        "I'll take the route 2",
+        "is the kitchen empty?",
+        "Search for a different path to the conference room",
+        "enumerate the objects you are seeing",
+        "do you see any refrigerator around?",
+        "what's the distance to the refrigerator?",
+        "where is the coffee machine you saw earlier located?"
+    ],
+    [
+        "I need to go to the conference room",
+        "OK, guide me through route 2",
+        "do you see anybody in the conference room?",
+        "tell me what you are seeing now",
+        "look for a coffee machine",
+        "what's the distance to the microwave oven?",
+        "do you remember where the bottle of water was located?"
+    ],
+    [
+        "How can I get to the conference room?",
+        "take me along route 1",
+        "do you see people inside the conference room?",
+        "take me another route",
+        "list whatever you are seeing",
+        "look for a bottle of water",
+        "how far is the bottle of water from my current position?",
+        "do you remember where the fridge was located?"
+    ]
+]

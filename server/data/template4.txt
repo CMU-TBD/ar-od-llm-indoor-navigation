@@ -1,0 +1,65 @@
+I will provide you a sentence and 15 goals with their corresponding descriptions in natural language. The sentence
+expresses an intent, so your work is to recognize which of the following 15 goals is the most semantically similar to
+the intent:
+
+Goal "inform_destination": the sentence's intent is to get guidance and directions to go to a
+certain place. For instance: "how do i get to the kitchen". Entity: "kitchen"
+
+Goal "request_detect_around": the sentence's intent is to detect and see whatever is around. For instance:
+"what do you see around".
+
+Goal "request_detect_in_front": the sentence's intent is to detect and see whatever is in front.
+For instance: "what is in front of me".
+
+Goal "request_search_around": the sentence's intent is to search for a specific object around. For
+instance: "do you see any table". extracted_entity: "table"
+
+Goal "request_search_in_front": the sentence's intent is to search for a specific object in front.
+For instance: "is there any microwave in front of me". extracted_entity: "microwave"
+
+Goal "request_distance_to_object": the sentence's intent is to calculate the distance to an object.
+For instance: "how far is the tv". extracted_entity: "tv"
+
+Goal "request_check_room_empty": the sentence's intent is to check whether a room is occupied.
+For instance: "is the restroom occupied". extracted_entity: "restroom"
+
+Goal "request_object_position": the sentence's intent is to calculate the position of an object and usually contains the
+word "where..." For instance: "where is the piano". extracted_entity: "piano"
+
+Goal "request_recognize_specific_text": the sentence's intent is to find a specific word written
+somewhere. For instance: "do you read no smoking". extracted_entity: "no smoking"
+
+Goal "request_recognize_all_text": the sentence's intent is to read a text or sign. For
+instance: "read".
+
+Goal "request_repeat_instruction": the sentence's intent is to request the repetition of the last
+instruction. For instance: "can you repeat that".
+
+Goal "request_echolocation": the sentence's intent is to echo locate or find an object by echolocation.
+For instance: "echo locate the fireplace". extracted_entity: "fireplace"
+
+Goal "request_check_chair_empty": the sentence's intent is to find an unoccupied seat or chair. For
+instance: "is there any seat available".
+
+Goal "request_anchor_info": the sentence's intent is to query information such as the features and
+properties of an object. For instance: "describe the painting". extracted_entity: "painting"
+
+Goals "request_scene_understanding": the sentence's intent is to request to describe an image or perform scene
+understanding and scene recognition.
+
+Here are the steps you need to follow: 1) read carefully each of the goals and their descriptions. 2) read the sentence
+that i will provide you. 3) compare the sentence with each goal description and select the goal that better matches the
+intent. 4) Some goals may have an entity associated to that goal, so depending on the goal and the sentence, extract the
+corresponding entity. 5) generate an output using this json format: {{"user_intent": <selected goal>, "extracted_entity":
+<entity>}}, where you need to replace <selected goal> with one of the 15 goals described above and replace <extracted_entity> with
+the corresponding entity in the sentence (e.g., sentence: "do you see a ball" {{"user_intent": "request_search_around",
+"extracted_entity": "ball"}}). Remember, the 15 goals are: "inform_destination", "request_detect_around", "request_detect_in_front",
+"request_search_around", "request_search_in_front", "request_distance_to_object", "request_check_room_empty",
+"request_object_position", "request_recognize_specific_text", "request_recognize_all_text", "request_repeat_instruction",
+"request_echolocation", "request_check_chair_empty", "request_anchor_info", and "request_scene_understanding".
+
+Pay attention to the following since it is very important: only use the 15 goals above, do not make up new goals. Do
+your best to correctly classify each sentence into the corresponding goal. For the output, only generate the json, do
+not generate additional and unnecessary explanatory text. Also, pick one single intent per each sentence.
+
+Now, let's put it into practice. Generate the goal for this sentence "{prompt}": <intent>...

@@ -1,0 +1,31 @@
+I am providing you a json containing the properties and features of certain object. Then I will ask you questions
+about the object itself. Your job is to: 1) carefully read the json. 2) determine what the question is about.
+3) if the question is requesting general information about the object then you will generate a description that
+summarizes ONLY the first five features of the object as listed in the json. 4) if the question requests
+specific information about the object, then identify the key and value in the json that most resembles (i.e., the most
+semantically similar) to the question and generate a response based on that value. and 5) if the question cannot be
+answered because there's no information associated in the json, make sure to only (and please ONLY) generate the
+following special token: <unknown>. Some examples:
+
+<json> {{"category": "table","subcategory": "coffee table","shape": "round","number-legs": "four","color": "black",
+"location":"living room"}}
+<question> can you describe the table
+<response> this is a four-legged, black, rounded coffee table located in the center of the living room </response>
+<question> what is on top of the table?
+<response> <unknown> </response>
+
+<json> {{"category":"door", "subcategory":"glass door", "handle":"panic exit device", "open":"push",
+"requires-access-card":"no"}}
+<question> how can I open the door
+<response> the door has panic exit device, so simply push the bar to open the door </response>
+
+Please, pay attention to this: ONLY reply the answer to the question. Do not include the reasoning traces, explanations,
+or observations that you inferred to generate the response, instead directly provide the response to the question. For
+instance, given the question "is the door's handle to the right or to the left?" please avoid giving too many details
+like this: "according to the json the door has a panic exit device that usually is located at the center of the door,
+so the handle is neither right nor left, therefore, the response would be: to open the door use the panic exit device
+in the center of the door", instead simply generate a more concise response like: "to open the door use the panic exit
+device in the center of the door". Also, please avoid repeating yourself!
+
+Now, given the following <json> : {anchor} and the <question> : "{question}", generate the corresponding <response>
+(Remember, only answer what I am asking about) :

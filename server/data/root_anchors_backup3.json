@@ -1,0 +1,100 @@
+{
+	"MasonTest": [
+		{
+			"anchorId": "0e0975b3-d6c7-4315-8b3d-42c9913cffb9",
+			"navcogId": "EDITOR_node_1521069260808",
+			"scenario": "MasonTest",
+			"timestamp": "06/07/2022 13:40:08"
+		},
+		{
+			"anchorId": "57a7bdef-1862-42b2-9da3-fb551facb7ec",
+			"navcogId": "EDITOR_node_1495728472921",
+			"scenario": "MasonTest",
+			"timestamp": "06/07/2022 13:40:22"
+		},
+		{
+			"anchorId": "79d8aa1b-2790-42fe-88e0-6067645acd1a",
+			"navcogId": "EDITOR_node_1502547065679",
+			"scenario": "MasonTest",
+			"timestamp": "06/07/2022 13:40:39"
+		},
+		{
+			"anchorId": "4a73a6f5-92e4-496b-8a4e-ee6b28c3b2e4",
+			"navcogId": "EDITOR_node_1502546977358",
+			"scenario": "MasonTest",
+			"timestamp": "06/07/2022 13:40:59"
+		}
+	],
+	"MasonLong": [
+		{
+			"anchorId": "83e40c87-910c-4c9f-bae2-92edd0879de2",
+			"navcogId": "EDITOR_node_1521069260808",
+			"scenario": "MasonLong",
+			"timestamp": "06/07/2022 21:44:54"
+		},
+		{
+			"anchorId": "0017a2f2-a59b-4d3c-8e5f-fdd748ec3c2a",
+			"navcogId": "EDITOR_node_1495728472921",
+			"scenario": "MasonLong",
+			"timestamp": "06/07/2022 21:45:09"
+		},
+		{
+			"anchorId": "2521d0be-3c90-423f-bbad-f14a2824715f",
+			"navcogId": "EDITOR_node_1502547065679",
+			"scenario": "MasonLong",
+			"timestamp": "06/07/2022 21:45:29"
+		},
+		{
+			"anchorId": "f03967c5-b52c-4f9f-bf84-816638d45d48",
+			"navcogId": "EDITOR_node_1502546977358",
+			"scenario": "MasonLong",
+			"timestamp": "06/07/2022 21:45:53"
+		},
+		{
+			"anchorId": "a1a72a3a-3106-4748-8cc6-6621ea62770e",
+			"navcogId": "EDITOR_node_1495814047305",
+			"scenario": "MasonLong",
+			"timestamp": "06/07/2022 21:46:16"
+		}
+	],
+	"Merida": [
+		{
+			"anchorId": "6704085c-5da0-4ab0-b46f-fd0a40d01809",
+			"navcogId": "EDITOR_node_1521069260808",
+			"scenario": "Merida",
+			"timestamp": "10/07/2022 06:16:59"
+		},
+		{
+			"anchorId": "48b59a67-e31f-4a56-afcb-464a98b406e7",
+			"navcogId": "EDITOR_node_1495728472921",
+			"scenario": "Merida",
+			"timestamp": "10/07/2022 06:17:16"
+		},
+		{
+			"anchorId": "413d89f8-ada5-420d-aac3-e85957644a3b",
+			"navcogId": "EDITOR_node_1502547065679",
+			"scenario": "Merida",
+			"timestamp": "10/07/2022 06:17:28"
+		}
+	],
+	"Spain": [
+		{
+			"anchorId": "07ea40d9-7078-48f5-a72b-1422f96cd26d",
+			"navcogId": "EDITOR_node_1521069260808",
+			"scenario": "Spain",
+			"timestamp": "10/07/2022 12:30:17"
+		},
+		{
+			"anchorId": "6c9b5c19-a8c1-4ac2-a9c0-d116ac9d5988",
+			"navcogId": "EDITOR_node_1495728472921",
+			"scenario": "Spain",
+			"timestamp": "10/07/2022 12:30:48"
+		},
+		{
+			"anchorId": "ce683434-7487-4b29-8dc1-10e4ef0a7363",
+			"navcogId": "EDITOR_node_1502547065679",
+			"scenario": "Spain",
+			"timestamp": "10/07/2022 12:31:11"
+		}
+	]
+}

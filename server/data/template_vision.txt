@@ -1,0 +1,1 @@
+{prompt}. Your response must be as much descriptive as possible, but make sure it doesn't exceed a maximum of 60 words.

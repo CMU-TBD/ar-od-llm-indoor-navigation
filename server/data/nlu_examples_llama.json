@@ -1,0 +1,130 @@
+{
+    "data": {
+        "inform_destination": [
+            "how can i get to <place>",
+            "i need to go to <place>",
+            "take me to <place>",
+            "how do I get to <place>",
+            "how to get to <place>",
+            "how do I go to <place>",
+            "take me along <place>",
+            "navigate to <place>",
+            "i want to go to <place>",
+            "which way should I go to get to <place>",
+            "guide me to <place>",
+            "lead the way to <place>",
+            "bring me to <place>",
+            "directions to the <place>"
+        ],
+        "request_detect_around": [
+            "what do you see",
+            "what is around",
+            "what do you see around",
+            "what is around me",
+            "are there things around me"
+        ],
+        "request_detect_in_front": [
+            "what's in front",
+            "what is in front of me",
+            "is there anything in front of me"
+        ],
+        "request_search_in_front": [
+            "is there any <object> in front",
+            "is there an <object> in front of me",
+            "is <object> in front of me"
+        ],
+        "request_search_around": [
+            "do you see any <object>",
+            "is there any <object>",
+            "is there a <object>",
+            "do you see a <object>",
+            "is there a <object> around",
+            "is there any <object> in this room",
+            "do you see any <object> around",
+            "do you see an <object>",
+            "do you see the <object>"
+        ],
+        "request_distance_to_object": [
+            "what's the distance <object>",
+            "what is the distance <object>",
+            "what's the distance to the <object>",
+            "what is the distance to the <object>",
+            "how far is <object>",
+            "how far away is the <object>",
+            "how far is it to the <object>",
+            "how close is the <object>",
+            "how close is <object>",
+            "how close am I to <object>"
+        ],
+        "request_check_room_empty": [
+            "is the <place> empty",
+            "is the <place> occupied",
+            "is there anyone in <place>",
+            "is there anyone in <place>",
+            "is someone in <place>",
+            "is the <place> busy",
+            "is the <place> being used",
+            "are there people in the <place>",
+            "is the <place> available"
+        ],
+        "request_object_position": [
+            "where is the <object>",
+            "where is the <object> located at",
+            "which is the location of the <object>",
+            "look for the <object>"
+        ],
+        "request_recognize_specific_text": [
+            "can you read <sentence>",
+            "do you read <sentence>"
+        ],
+        "request_recognize_all_text": [
+            "read",
+            "read whatever you see in front",
+            "can you read this for me",
+            "what does it say",
+            "what's written here"
+        ],
+        "request_repeat_instruction": [
+            "can you repeat that",
+            "say it again",
+            "repeat the last instruction",
+            "what was that",
+            "what did you say"
+        ],
+        "request_lost": [
+            "I'm lost",
+            "I am lost",
+            "keep navigating",
+            "continue navigation"
+        ],
+        "request_echolocation": [
+            "echo locate <object>",
+            "echo-locate <object>",
+            "echolocate <object>",
+            "echo location <object>",
+            "echolocation <object>"
+        ],
+        "request_check_chair_empty": [
+            "is there any seat available",
+            "are there any empty seats",
+            "are there any open seats nearby",
+            "is there a place to sit",
+            "are there any free chairs close by",
+            "is there anywhere I can sit down",
+            "point a place where I can sit",
+            "are there any unoccupied seats",
+            "find an available seat",
+            "find an available chair",
+            "find a seat"
+        ],
+        "request_anchor_info": [
+            "tell me more about <object>",
+            "what material this is made of",
+            "how can interact with it",
+            "describe the <object>",
+            "tell me how I can interact with <object>",
+            "what kind of properties does the <object> have",
+            "what are the main features of the <object>"
+        ]
+    }
+}

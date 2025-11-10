@@ -1,0 +1,18 @@
+[
+	{
+		"user_intent": "reqDetectAround",
+		"extracted_entity": ": ",
+		"x_time": "273.14864897727966",
+		"z_intent": "0",
+		"z_entity": "0",
+		"z_utterance": "how can i get to 2nd floor cafeteria"
+	},
+	{
+		"user_intent": "infDestination",
+		"extracted_entity": ": ",
+		"x_time": "28.58121395111084",
+		"z_intent": "0",
+		"z_entity": "0",
+		"z_utterance": "i need to go to food court"
+	}
+]
