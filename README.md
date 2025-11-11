@@ -1,4 +1,4 @@
-# AR/OD/LLM Indoor Navigation System
+# Indoor Navigation System for Blind People via Cognitive Architectures, Augmented Reality and LLMs
 
 A multimodal assistive navigation system combining Augmented Reality (AR), Object Detection (OD), and Large Language Models (LLM) to enable indoor navigation for blind and visually impaired users through a cognitive architecture framework.
 
